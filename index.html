@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nadesh M — AWS Cloud Engineer &amp; Junior DevOps Engineer based in Nagercoil, Tamil Nadu.">
+  <title>Nadesh M — Cloud &amp; DevOps Engineer</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/icons/favicon.svg">
+
+  <!-- Google Fonts: Space Grotesk (Display), Inter (Body), JetBrains Mono (Code/Labels) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link visually-hidden">Skip to main content</a>
+
+  <!-- Floating Pill Header & Responsive Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner nav-shell">
+      <a class="site-logo" href="#home" aria-label="Nadesh M Home">
+        <span class="logo-dot" aria-hidden="true"></span>
+        <span>NADESH<span class="text-red">.M</span></span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <button
+          class="menu-button"
+          type="button"
+          popovertarget="site-menu"
+          popovertargetaction="toggle"
+          aria-controls="site-menu"
+          aria-expanded="false"
+        >
+          <i class="fa-solid fa-bars" aria-hidden="true"></i>
+          <span>Menu</span>
+        </button>
+
+        <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#certifications">Credentials</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a href="./assets/resume.pdf" class="nav-cta" download="Nadesh-M-Resume.pdf">
+        <span>Resume</span>
+        <i class="fa-solid fa-arrow-down" aria-hidden="true"></i>
+      </a>
+    </div>
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <!-- Hero Section -->
+    <section id="home" class="hero" tabindex="-1" aria-labelledby="hero-title">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="hero-glow" aria-hidden="true"></div>
+
+      <div class="container hero-layout">
+        <div class="hero-main">
+          <p class="hero-eyebrow">
+            <span class="eyebrow-line" aria-hidden="true"></span>
+            <span>NAGERCOIL, TN &middot; OPEN TO ROLES</span>
+          </p>
+
+          <h1 id="hero-title" class="display-title">
+            Nadesh M<span class="text-red">.</span>
+          </h1>
+          <p class="hero-role">
+            AWS Cloud Engineer <span class="role-sep" aria-hidden="true">/</span> Junior DevOps Engineer
+          </p>
+
+          <p class="hero-lead">
+            Building, automating, and deploying scalable AWS infrastructure, Linux systems,
+            CI/CD pipelines, and observable containerized workloads.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-red">
+              <span>Explore Work</span>
+              <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+            </a>
+            <a href="./assets/resume.pdf" class="btn btn-ghost" download="Nadesh-M-Resume.pdf">
+              <span>Download Resume</span>
+              <i class="fa-solid fa-download" aria-hidden="true"></i>
+            </a>
+            <div class="hero-socials">
+              <a href="https://github.com/Nadesh-M" target="_blank" rel="noopener noreferrer" class="icon-btn" aria-label="Nadesh M on GitHub">
+                <i class="fa-brands fa-github" aria-hidden="true"></i>
+              </a>
+              <a href="https://www.linkedin.com/in/nadesh-m" target="_blank" rel="noopener noreferrer" class="icon-btn" aria-label="Nadesh M on LinkedIn">
+                <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3D Perspective Terminal Stack -->
+        <aside class="hero-visual" aria-label="Engineer profile specification">
+          <div class="hero-stage">
+            <div class="stage-chip chip-top" aria-hidden="true">
+              <span class="chip-dot"></span>
+              <span>AWS &middot; ap-south-2</span>
+            </div>
+
+            <div class="card terminal-card">
+              <div class="terminal-bar">
+                <div class="terminal-dots" aria-hidden="true">
+                  <span class="dot-red"></span>
+                  <span></span>
+                  <span></span>
+                </div>
+                <span class="terminal-title">nadesh.config.yaml</span>
+              </div>
+              <pre class="terminal-body"><code><span class="k">name</span>: <span class="v">Nadesh M</span>
+<span class="k">role</span>: <span class="v">AWS Cloud | Junior DevOps</span>
+<span class="k">base</span>: <span class="v">Nagercoil, Tamil Nadu</span>
+<span class="k">degree</span>: <span class="v">B.Tech AI &amp; DS (8.86)</span>
+
+<span class="k">stack</span>:
+  <span class="k">cloud</span>: [EC2, S3, VPC, IAM, RDS]
+  <span class="k">iac</span>: [Terraform, Ansible]
+  <span class="k">containers</span>: [Docker, Kubernetes]
+  <span class="k">observe</span>: [Prometheus, Grafana]</code></pre>
+            </div>
+
+            <div class="stage-chip chip-bottom" aria-hidden="true">
+              <img class="skill-logo" src="./assets/icons/terraform.svg" alt="" width="16" height="16">
+              <span>Terraform &middot; Docker &middot; K8s</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <!-- Crisp Marquee Tech Strip -->
+      <div class="tech-ticker" aria-label="Core technologies">
+        <div class="ticker-track">
+          <span class="ticker-item"><img src="./assets/icons/aws.svg" alt="" width="18" height="18">AWS</span>
+          <span class="ticker-sep" aria-hidden="true">/</span>
+          <span class="ticker-item"><img src="./assets/icons/linux.svg" alt="" width="18" height="18">Linux</span>
+          <span class="ticker-sep" aria-hidden="true">/</span>
+          <span class="ticker-item"><img src="./assets/icons/docker.svg" alt="" width="18" height="18">Docker</span>
+          <span class="ticker-sep" aria-hidden="true">/</span>
+          <span class="ticker-item"><img src="./assets/icons/kubernetes.svg" alt="" width="18" height="18">Kubernetes</span>
+          <span class="ticker-sep" aria-hidden="true">/</span>
+          <span class="ticker-item"><img src="./assets/icons/terraform.svg" alt="" width="18" height="18">Terraform</span>
+          <span class="ticker-sep" aria-hidden="true">/</span>
+          <span class="ticker-item"><img src="./assets/icons/jenkins.svg" alt="" width="18" height="18">Jenkins</span>
+          <span class="ticker-sep" aria-hidden="true">/</span>
+          <span class="ticker-item"><img src="./assets/icons/prometheus.svg" alt="" width="18" height="18">Prometheus</span>
+          <span class="ticker-sep" aria-hidden="true">/</span>
+          <span class="ticker-item"><img src="./assets/icons/grafana.svg" alt="" width="18" height="18">Grafana</span>
+          <span class="ticker-sep" aria-hidden="true">/</span>
+          <span class="ticker-item"><img src="./assets/icons/git.svg" alt="" width="18" height="18">Git</span>
+          <span class="ticker-sep" aria-hidden="true">/</span>
+          <!-- Duplicate for seamless loop -->
+          <span class="ticker-item" aria-hidden="true"><img src="./assets/icons/aws.svg" alt="" width="18" height="18">AWS</span>
+          <span class="ticker-sep" aria-hidden="true">/</span>
+          <span class="ticker-item" aria-hidden="true"><img src="./assets/icons/linux.svg" alt="" width="18" height="18">Linux</span>
+          <span class="ticker-sep" aria-hidden="true">/</span>
+          <span class="ticker-item" aria-hidden="true"><img src="./assets/icons/docker.svg" alt="" width="18" height="18">Docker</span>
+          <span class="ticker-sep" aria-hidden="true">/</span>
+          <span class="ticker-item" aria-hidden="true"><img src="./assets/icons/kubernetes.svg" alt="" width="18" height="18">Kubernetes</span>
+          <span class="ticker-sep" aria-hidden="true">/</span>
+          <span class="ticker-item" aria-hidden="true"><img src="./assets/icons/terraform.svg" alt="" width="18" height="18">Terraform</span>
+          <span class="ticker-sep" aria-hidden="true">/</span>
+          <span class="ticker-item" aria-hidden="true"><img src="./assets/icons/jenkins.svg" alt="" width="18" height="18">Jenkins</span>
+          <span class="ticker-sep" aria-hidden="true">/</span>
+          <span class="ticker-item" aria-hidden="true"><img src="./assets/icons/prometheus.svg" alt="" width="18" height="18">Prometheus</span>
+          <span class="ticker-sep" aria-hidden="true">/</span>
+          <span class="ticker-item" aria-hidden="true"><img src="./assets/icons/grafana.svg" alt="" width="18" height="18">Grafana</span>
+          <span class="ticker-sep" aria-hidden="true">/</span>
+          <span class="ticker-item" aria-hidden="true"><img src="./assets/icons/git.svg" alt="" width="18" height="18">Git</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 About & Experience Timeline -->
+    <section id="about" class="section" tabindex="-1" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-index">01</span>
+          <h2 id="about-title" class="section-title">About &amp; Experience</h2>
+        </div>
+
+        <div class="about-editorial">
+          <div class="about-left-col">
+            <p class="mono-label">PROFILE SUMMARY</p>
+            <p class="about-lead">
+              AWS Cloud Engineer with hands-on experience in <span class="text-red">cloud infrastructure</span>,
+              Linux administration, networking, security, and application deployment.
+            </p>
+            <p class="about-sub">
+              B.Tech in Artificial Intelligence &amp; Data Science from Ponjesly College of Engineering
+              (2022&ndash;2026). Focused on building secure, scalable, and observable cloud environments.
+            </p>
+
+            <div class="metrics-cross" aria-label="Verified highlights">
+              <div class="metric-item">
+                <span class="metric-val">20<span class="text-red">+</span></span>
+                <span class="metric-lbl">Instances Supported</span>
+              </div>
+              <div class="metric-item">
+                <span class="metric-val"><span class="text-red">~</span>20</span>
+                <span class="metric-lbl">AWS Services Used</span>
+              </div>
+              <div class="metric-item">
+                <span class="metric-val">8.86</span>
+                <span class="metric-lbl">B.Tech CGPA</span>
+              </div>
+              <div class="metric-item">
+                <span class="metric-val">04</span>
+                <span class="metric-lbl">Certificates Earned</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline" aria-label="Experience timeline">
+            <article class="timeline-item">
+              <span class="timeline-node" aria-hidden="true"></span>
+              <div class="timeline-top">
+                <span class="timeline-date">SEP 2026 &ndash; DEC 2026</span>
+                <span class="timeline-loc">Nagercoil, TN</span>
+              </div>
+              <h3 class="timeline-role">DevOps Trainee</h3>
+              <p class="timeline-org">Azentra Global</p>
+              <ul class="timeline-bullets">
+                <li>Applied DevOps, cloud computing, Linux administration, and automation practices in hands-on training.</li>
+                <li>Used Git, Docker, Jenkins, Terraform, and Kubernetes across CI/CD workflows.</li>
+                <li>Applied Bash scripting, networking, version control, and deployment workflows.</li>
+              </ul>
+            </article>
+
+            <article class="timeline-item">
+              <span class="timeline-node" aria-hidden="true"></span>
+              <div class="timeline-top">
+                <span class="timeline-date">JUN 2026 &ndash; AUG 2026</span>
+                <span class="timeline-loc">Nagercoil, TN</span>
+              </div>
+              <h3 class="timeline-role">AWS Cloud Engineer Intern</h3>
+              <p class="timeline-org">AK Infopark</p>
+              <ul class="timeline-bullets">
+                <li>Supported AWS cloud infrastructure, Linux servers, and deployment environments across 20+ instances.</li>
+                <li>Configured and managed nearly 20 AWS services including EC2, S3, IAM, and VPC.</li>
+                <li>Configured VPC networking, Security Groups, IAM permissions, and infrastructure settings.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 Skills Hairline Matrix -->
+    <section id="skills" class="section" tabindex="-1" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-index">02</span>
+          <h2 id="skills-title" class="section-title">Technical Stack</h2>
+        </div>
+
+        <div class="skills-matrix">
+          <div class="matrix-row">
+            <h3 class="matrix-label">CLOUD / AWS</h3>
+            <ul class="chip-grid">
+              <li class="skill-chip"><img src="./assets/icons/aws-ec2.svg" alt="" width="18" height="18"><span>Amazon EC2</span></li>
+              <li class="skill-chip"><img src="./assets/icons/aws-s3.svg" alt="" width="18" height="18"><span>S3</span></li>
+              <li class="skill-chip"><img src="./assets/icons/aws-iam.svg" alt="" width="18" height="18"><span>IAM</span></li>
+              <li class="skill-chip"><img src="./assets/icons/aws-vpc.svg" alt="" width="18" height="18"><span>VPC</span></li>
+              <li class="skill-chip"><img src="./assets/icons/aws-rds.svg" alt="" width="18" height="18"><span>RDS</span></li>
+              <li class="skill-chip"><img src="./assets/icons/aws-cloudwatch.svg" alt="" width="18" height="18"><span>CloudWatch</span></li>
+              <li class="skill-chip"><img src="./assets/icons/aws-cloudtrail.svg" alt="" width="18" height="18"><span>CloudTrail</span></li>
+              <li class="skill-chip"><img src="./assets/icons/aws-lambda.svg" alt="" width="18" height="18"><span>Lambda</span></li>
+              <li class="skill-chip"><img src="./assets/icons/aws-cloudfront.svg" alt="" width="18" height="18"><span>CloudFront</span></li>
+              <li class="skill-chip"><img src="./assets/icons/aws-route53.svg" alt="" width="18" height="18"><span>Route 53</span></li>
+              <li class="skill-chip"><img src="./assets/icons/aws-acm.svg" alt="" width="18" height="18"><span>ACM</span></li>
+              <li class="skill-chip"><img src="./assets/icons/aws-kms.svg" alt="" width="18" height="18"><span>KMS</span></li>
+              <li class="skill-chip"><img src="./assets/icons/aws-orange.svg" alt="" width="18" height="18"><span>Auto Scaling</span></li>
+              <li class="skill-chip"><img src="./assets/icons/aws-sns.svg" alt="" width="18" height="18"><span>SNS</span></li>
+              <li class="skill-chip"><img src="./assets/icons/aws-orange.svg" alt="" width="18" height="18"><span>GuardDuty</span></li>
+              <li class="skill-chip"><img src="./assets/icons/aws-secrets-manager.svg" alt="" width="18" height="18"><span>Secrets Manager</span></li>
+            </ul>
+          </div>
+
+          <div class="matrix-row">
+            <h3 class="matrix-label">DEVOPS &amp; GIT</h3>
+            <ul class="chip-grid">
+              <li class="skill-chip"><img src="./assets/icons/docker.svg" alt="" width="18" height="18"><span>Docker</span></li>
+              <li class="skill-chip"><img src="./assets/icons/kubernetes.svg" alt="" width="18" height="18"><span>Kubernetes</span></li>
+              <li class="skill-chip"><img src="./assets/icons/terraform.svg" alt="" width="18" height="18"><span>Terraform</span></li>
+              <li class="skill-chip"><img src="./assets/icons/jenkins.svg" alt="" width="18" height="18"><span>Jenkins</span></li>
+              <li class="skill-chip"><img src="./assets/icons/github-actions.svg" alt="" width="18" height="18"><span>GitHub Actions</span></li>
+              <li class="skill-chip"><img src="./assets/icons/aws-codecommit.svg" alt="" width="18" height="18"><span>AWS CodeCommit</span></li>
+              <li class="skill-chip"><img src="./assets/icons/nginx.svg" alt="" width="18" height="18"><span>Nginx</span></li>
+              <li class="skill-chip"><img src="./assets/icons/git.svg" alt="" width="18" height="18"><span>Git</span></li>
+              <li class="skill-chip"><img src="./assets/icons/github.svg" alt="" width="18" height="18"><span>GitHub</span></li>
+            </ul>
+          </div>
+
+          <div class="matrix-row">
+            <h3 class="matrix-label">NETWORKING</h3>
+            <ul class="chip-grid">
+              <li class="skill-chip"><img src="./assets/icons/aws-vpc.svg" alt="" width="18" height="18"><span>VPC</span></li>
+              <li class="skill-chip"><img src="./assets/icons/aws-vpc.svg" alt="" width="18" height="18"><span>Subnets</span></li>
+              <li class="skill-chip"><img src="./assets/icons/aws-vpc.svg" alt="" width="18" height="18"><span>Route Tables</span></li>
+              <li class="skill-chip"><img src="./assets/icons/aws-vpc.svg" alt="" width="18" height="18"><span>Internet Gateway</span></li>
+              <li class="skill-chip"><img src="./assets/icons/aws-vpc.svg" alt="" width="18" height="18"><span>NAT Gateway</span></li>
+              <li class="skill-chip"><img src="./assets/icons/aws-iam.svg" alt="" width="18" height="18"><span>Security Groups</span></li>
+              <li class="skill-chip"><img src="./assets/icons/aws-acm.svg" alt="" width="18" height="18"><span>HTTP / HTTPS</span></li>
+              <li class="skill-chip"><img src="./assets/icons/aws-route53.svg" alt="" width="18" height="18"><span>DNS</span></li>
+            </ul>
+          </div>
+
+          <div class="matrix-row">
+            <h3 class="matrix-label">OS &amp; SYSTEMS</h3>
+            <ul class="chip-grid">
+              <li class="skill-chip"><img src="./assets/icons/ubuntu.svg" alt="" width="18" height="18"><span>Linux Administration (Ubuntu)</span></li>
+              <li class="skill-chip"><img src="./assets/icons/windows.svg" alt="" width="18" height="18"><span>Windows Administration</span></li>
+            </ul>
+          </div>
+
+          <div class="matrix-row">
+            <h3 class="matrix-label">CODE &amp; DATABASE</h3>
+            <ul class="chip-grid">
+              <li class="skill-chip"><img src="./assets/icons/python.svg" alt="" width="18" height="18"><span>Python</span></li>
+              <li class="skill-chip"><img src="./assets/icons/bash.svg" alt="" width="18" height="18"><span>Bash Scripting</span></li>
+              <li class="skill-chip"><img src="./assets/icons/mysql.svg" alt="" width="18" height="18"><span>MySQL</span></li>
+              <li class="skill-chip"><img src="./assets/icons/aws-rds.svg" alt="" width="18" height="18"><span>Amazon RDS</span></li>
+              <li class="skill-chip"><img src="./assets/icons/aws-dynamodb.svg" alt="" width="18" height="18"><span>Amazon DynamoDB</span></li>
+            </ul>
+          </div>
+
+          <div class="matrix-row">
+            <h3 class="matrix-label">MONITORING</h3>
+            <ul class="chip-grid">
+              <li class="skill-chip"><img src="./assets/icons/grafana.svg" alt="" width="18" height="18"><span>Grafana</span></li>
+              <li class="skill-chip"><img src="./assets/icons/prometheus.svg" alt="" width="18" height="18"><span>Prometheus</span></li>
+              <li class="skill-chip"><img src="./assets/icons/uptime-kuma.svg" alt="" width="18" height="18"><span>Uptime Kuma</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 Selected Projects -->
+    <section id="projects" class="section" tabindex="-1" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-head head-split">
+          <div class="head-left">
+            <span class="section-index">03</span>
+            <h2 id="projects-title" class="section-title">Selected Projects</h2>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="filter-btn" data-filter="aws" aria-pressed="false">AWS</button>
+            <button type="button" class="filter-btn" data-filter="iac" aria-pressed="false">IaC</button>
+            <button type="button" class="filter-btn" data-filter="monitoring" aria-pressed="false">Monitoring</button>
+            <button type="button" class="filter-btn" data-filter="ai" aria-pressed="false">AI</button>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <article class="card project-card" data-category="aws">
+            <div class="project-media">
+              <span class="project-num" aria-hidden="true">01</span>
+              <img src="./assets/images/flask-aws-architecture.svg" alt="Architecture diagram for Python Flask Web Application Deployment on AWS" width="640" height="360" loading="lazy">
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Python / Flask Web App on AWS</h3>
+              <p class="project-desc">Deployed on Ubuntu EC2 with Nginx reverse proxy, public/private VPC subnets, Route 53, ACM HTTPS, Amazon RDS, and CloudWatch/SNS alerting.</p>
+              <p class="project-tags">EC2 &middot; Nginx &middot; VPC &middot; RDS &middot; Route 53 &middot; CloudWatch</p>
+              <a href="https://github.com/Nadesh-M" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="GitHub profile for Python Flask Web App on AWS">
+                <span>View on GitHub</span>
+                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+
+          <article class="card project-card" data-category="ai">
+            <div class="project-media">
+              <span class="project-num" aria-hidden="true">02</span>
+              <img src="./assets/images/excuse-ai-architecture.svg" alt="Workflow diagram for Excuse Pattern Recognition AI" width="640" height="360" loading="lazy">
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Excuse Pattern Recognition AI</h3>
+              <p class="project-desc">AI-powered task management and delay analysis app built with Python, NLP, and Machine Learning to identify excuse patterns.</p>
+              <p class="project-tags">Python &middot; NLP &middot; Machine Learning &middot; Data Processing</p>
+              <a href="https://github.com/Nadesh-M" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="GitHub profile for Excuse Pattern Recognition AI">
+                <span>View on GitHub</span>
+                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+
+          <article class="card project-card" data-category="aws iac">
+            <div class="project-media">
+              <span class="project-num" aria-hidden="true">03</span>
+              <img src="./assets/images/terraform-aws-architecture.svg" alt="Architecture diagram for aws-terraform-infrastructure-automation" width="640" height="360" loading="lazy">
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">aws-terraform-infrastructure-automation</h3>
+              <p class="project-desc">Provisioning AWS VPC, public subnet, internet gateway, route table, and EC2 resources in <code>ap-south-2</code> using Terraform.</p>
+              <p class="project-tags">Terraform &middot; HCL &middot; AWS VPC &middot; EC2 &middot; ap-south-2</p>
+              <a href="https://github.com/Nadesh-M/aws-terraform-infrastructure-automation" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="GitHub repository aws-terraform-infrastructure-automation">
+                <span>View Repository</span>
+                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+
+          <article class="card project-card" data-category="aws">
+            <div class="project-media">
+              <span class="project-num" aria-hidden="true">04</span>
+              <img src="./assets/images/s3-cloudfront-architecture.svg" alt="Architecture diagram for aws-s3-static-website-hosting" width="640" height="360" loading="lazy">
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">aws-s3-static-website-hosting</h3>
+              <p class="project-desc">Static website hosting on Amazon S3 using S3 Static Website Hosting and a public-read bucket policy.</p>
+              <p class="project-tags">Amazon S3 &middot; HTML &middot; Bucket Policy</p>
+              <a href="https://github.com/Nadesh-M/aws-s3-static-website-hosting" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="GitHub repository aws-s3-static-website-hosting">
+                <span>View Repository</span>
+                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+
+          <article class="card project-card" data-category="aws monitoring">
+            <div class="project-media">
+              <span class="project-num" aria-hidden="true">05</span>
+              <img src="./assets/images/prometheus-grafana-ec2-architecture.svg" alt="Architecture diagram for linux-server-monitoring-prometheus-grafana" width="640" height="360" loading="lazy">
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">linux-server-monitoring-prometheus-grafana</h3>
+              <p class="project-desc">Linux server monitoring on AWS EC2 (Ubuntu 22.04) using Node Exporter, Prometheus, and Grafana.</p>
+              <p class="project-tags">EC2 &middot; Ubuntu 22.04 &middot; Node Exporter &middot; Prometheus &middot; Grafana</p>
+              <a href="https://github.com/Nadesh-M/linux-server-monitoring-prometheus-grafana" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="GitHub repository linux-server-monitoring-prometheus-grafana">
+                <span>View Repository</span>
+                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 Credentials -->
+    <section id="certifications" class="section" tabindex="-1" aria-labelledby="certifications-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-index">04</span>
+          <h2 id="certifications-title" class="section-title">Education &amp; Certifications</h2>
+        </div>
+
+        <div class="cred-showcase">
+          <article class="edu-spotlight card">
+            <div class="edu-main">
+              <span class="cred-pill">EDUCATION &middot; 2022&ndash;2026</span>
+              <h3 class="edu-title">B.Tech &mdash; Artificial Intelligence and Data Science</h3>
+              <p class="edu-school">Ponjesly College of Engineering, Nagercoil, Tamil Nadu</p>
+            </div>
+            <div class="edu-score">
+              <span class="score-num">8.86</span>
+              <span class="score-den">/ 10.00 CGPA</span>
+            </div>
+          </article>
+
+          <div class="certs-modern-grid">
+            <article class="cert-tile card">
+              <div class="cert-tile-top">
+                <span class="cert-icon-box" aria-hidden="true"><img src="./assets/icons/aws.svg" alt="" width="22" height="22"></span>
+                <span class="cert-tag">01 &middot; CLOUD</span>
+              </div>
+              <h3 class="cert-tile-title">AWS Cloud Practitioner Essentials</h3>
+              <p class="cert-tile-org">Amazon Web Services (AWS)</p>
+            </article>
+
+            <article class="cert-tile card">
+              <div class="cert-tile-top">
+                <span class="cert-icon-box" aria-hidden="true"><i class="fa-solid fa-certificate"></i></span>
+                <span class="cert-tag">02 &middot; CLOUD</span>
+              </div>
+              <h3 class="cert-tile-title">Learn Cloud Computing Fundamentals for Free</h3>
+              <p class="cert-tile-org">Simplilearn</p>
+            </article>
+
+            <article class="cert-tile card">
+              <div class="cert-tile-top">
+                <span class="cert-icon-box" aria-hidden="true"><i class="fa-solid fa-award"></i></span>
+                <span class="cert-tag">03 &middot; AWS</span>
+              </div>
+              <h3 class="cert-tile-title">AWS Cloud Engineer Intern Certificate</h3>
+              <p class="cert-tile-org">AK Infopark</p>
+            </article>
+
+            <article class="cert-tile card">
+              <div class="cert-tile-top">
+                <span class="cert-icon-box" aria-hidden="true"><i class="fa-solid fa-award"></i></span>
+                <span class="cert-tag">04 &middot; DEVOPS</span>
+              </div>
+              <h3 class="cert-tile-title">DevOps Intern Certificate</h3>
+              <p class="cert-tile-org">Azentra Global</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 Contact & Resume -->
+    <section id="contact" class="section contact-section" tabindex="-1" aria-labelledby="contact-title">
+      <div class="container">
+        <div id="resume" class="contact-split" tabindex="-1">
+          <div class="contact-intro">
+            <span class="section-index">05 / CONTACT</span>
+            <h2 id="contact-title" class="contact-headline">
+              Let&apos;s build something <span class="text-red">reliable.</span>
+            </h2>
+            <p class="contact-sub">
+              Open to entry-level AWS Cloud Engineer, Cloud Support, and Junior DevOps Engineer roles.
+              Based in Nagercoil, Tamil Nadu.
+            </p>
+            <div class="contact-cta-row">
+              <a href="./assets/resume.pdf" class="btn btn-red" download="Nadesh-M-Resume.pdf">
+                <span>Download Resume (PDF)</span>
+                <i class="fa-solid fa-download" aria-hidden="true"></i>
+              </a>
+              <span class="avail-badge">
+                <span class="pulse-dot" aria-hidden="true"></span>
+                <span>Open to Work</span>
+              </span>
+            </div>
+          </div>
+
+          <div class="contact-channels" aria-label="Contact channels">
+            <div class="channel-row">
+              <span class="channel-icon" aria-hidden="true"><i class="fa-solid fa-envelope"></i></span>
+              <div class="channel-body">
+                <span class="channel-label">EMAIL</span>
+                <a href="mailto:nadeshm2004@zohomail.in" class="channel-value">nadeshm2004@zohomail.in</a>
+              </div>
+              <button type="button" class="copy-btn" id="copy-email-btn" data-email="nadeshm2004@zohomail.in" aria-label="Copy email address">
+                <i class="fa-regular fa-copy" aria-hidden="true"></i>
+                <span>Copy</span>
+              </button>
+              <span id="copy-status" class="visually-hidden" aria-live="polite"></span>
+            </div>
+
+            <a href="tel:+916374786124" class="channel-row channel-link">
+              <span class="channel-icon" aria-hidden="true"><i class="fa-solid fa-phone"></i></span>
+              <div class="channel-body">
+                <span class="channel-label">PHONE</span>
+                <span class="channel-value">+91 6374786124</span>
+              </div>
+              <i class="fa-solid fa-arrow-up-right-from-square channel-arrow" aria-hidden="true"></i>
+            </a>
+
+            <a href="https://wa.me/916374786124" target="_blank" rel="noopener noreferrer" class="channel-row channel-link">
+              <span class="channel-icon" aria-hidden="true"><i class="fa-brands fa-whatsapp"></i></span>
+              <div class="channel-body">
+                <span class="channel-label">WHATSAPP</span>
+                <span class="channel-value">+91 6374786124</span>
+              </div>
+              <i class="fa-solid fa-arrow-up-right-from-square channel-arrow" aria-hidden="true"></i>
+            </a>
+
+            <a href="https://github.com/Nadesh-M" target="_blank" rel="noopener noreferrer" class="channel-row channel-link">
+              <span class="channel-icon" aria-hidden="true"><i class="fa-brands fa-github"></i></span>
+              <div class="channel-body">
+                <span class="channel-label">GITHUB</span>
+                <span class="channel-value">github.com/Nadesh-M</span>
+              </div>
+              <i class="fa-solid fa-arrow-up-right-from-square channel-arrow" aria-hidden="true"></i>
+            </a>
+
+            <a href="https://www.linkedin.com/in/nadesh-m" target="_blank" rel="noopener noreferrer" class="channel-row channel-link">
+              <span class="channel-icon" aria-hidden="true"><i class="fa-brands fa-linkedin-in"></i></span>
+              <div class="channel-body">
+                <span class="channel-label">LINKEDIN</span>
+                <span class="channel-value">linkedin.com/in/nadesh-m</span>
+              </div>
+              <i class="fa-solid fa-arrow-up-right-from-square channel-arrow" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year">2026</span> Nadesh M</p>
+      <p>AWS Cloud Engineer &middot; Junior DevOps Engineer &middot; Nagercoil, Tamil Nadu</p>
+    </div>
+  </footer>
+
+  <script src="./js/script.js" defer></script>
+</body>
+</html>
